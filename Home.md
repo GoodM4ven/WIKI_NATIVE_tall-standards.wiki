@@ -4,7 +4,7 @@
 - [**A**lpineJS](#)
 - [**L**ivewire](#)
 - [**L**aravel](#)
-- [Filament](#)
+- [FilamentPHP](#)
 - [PestPHP](#)
 
 [B] The Web:
