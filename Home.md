@@ -1,1 +1,20 @@
-Welcome to the TALL-STANDARDS wiki!
+TALL-Stack:
+
+- [**T**ailwindCSS](#)
+- [**A**lpineJS](#)
+- [**L**ivewire](#)
+- [**L**aravel](#)
+- [Filament](#)
+- [PestPHP](#)
+
+The Web:
+
+- [PHP](#)
+- [HTML](#)
+- [JS](#)
+- [CSS](#)
+
+Programming:
+
+- [IDE](#)
+- [Version Control](#)
