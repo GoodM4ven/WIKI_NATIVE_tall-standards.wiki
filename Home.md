@@ -1,4 +1,4 @@
-TALL-Stack:
+[A] TALL-Stack:
 
 - [**T**ailwindCSS](#)
 - [**A**lpineJS](#)
@@ -7,14 +7,14 @@ TALL-Stack:
 - [Filament](#)
 - [PestPHP](#)
 
-The Web:
+[B] The Web:
 
 - [HTML](#)
 - [JS](#)
 - [CSS](#)
 - [PHP](#)
 
-Programming:
+[C] Development:
 
 - [IDE](#)
 - [Version Control](#)
