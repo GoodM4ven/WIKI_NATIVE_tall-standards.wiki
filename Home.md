@@ -9,10 +9,10 @@ TALL-Stack:
 
 The Web:
 
-- [PHP](#)
 - [HTML](#)
 - [JS](#)
 - [CSS](#)
+- [PHP](#)
 
 Programming:
 
