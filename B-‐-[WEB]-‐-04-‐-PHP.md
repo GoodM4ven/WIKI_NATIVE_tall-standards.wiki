@@ -1,4 +1,4 @@
-99.99% of the servers' language pretty much, is [PHP]; just saying!
++75% of the servers' pretty much, are in [PHP](https://php.net); just saying!
 
 ## Best Practices
 
