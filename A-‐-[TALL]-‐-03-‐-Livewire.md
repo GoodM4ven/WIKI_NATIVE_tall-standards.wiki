@@ -1,5 +1,10 @@
-Laravel Livewire
+# Laravel [Livewire](https://livewire.laravel.com)
 
-- ...
-- ...
-- ...
+A wrapper around `axios`, plus morphing techniques, in order to gift ordinary views their reactivity facade! Sure it's fake, but at least it's beautiful; and you get to keep your hair, as you don't need to learn one of those JS frakeworks!
+
+## Prerequisite Knowledge
+
+- API calls can never be done from within Livewire in its persistent session setup. So the next time you spend 3 days trying to make `Http` facade work with API routes protected by [Sanctum](https://laravel.com/docs/sanctum), just remember that I bloody warned you.
+  - Instead you should dispatch out to the front-end and `axios` from there, then you're free to send the results back. And don't worry about the security of exposing those public methods and properties, since we already did and created a [package](https://github.com/VPremiss/Livewire-Nonceable) for it!
+    - So again, if there are data sent back to Livewire, it must be received by a public method. Securing those is essential.
+  - Because of this, the current authentication flow is done via API and through the front-end as well.
