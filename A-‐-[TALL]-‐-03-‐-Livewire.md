@@ -1,6 +1,4 @@
-# Laravel [Livewire](https://livewire.laravel.com)
-
-A wrapper around `axios`, plus morphing techniques, in order to gift ordinary views their reactivity facade! Sure it's fake, but at least it's beautiful; and you get to keep your hair, as you don't need to learn one of those JS frakeworks!
+Laravel [Livewire](https://livewire.laravel.com) is a wrapper around `axios`, plus morphing techniques, in order to gift ordinary views their reactivity facade! Sure it's fake, but at least it's beautiful; and you get to keep your hair, as you don't need to learn one of those JS frakeworks!
 
 ## Prerequisite Knowledge
 
