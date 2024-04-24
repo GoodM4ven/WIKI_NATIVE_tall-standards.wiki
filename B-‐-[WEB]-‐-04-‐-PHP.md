@@ -1,4 +1,4 @@
-+75% of the servers' pretty much, are in [PHP](https://php.net); just saying!
++75% of the servers' pretty much, are [PHP](https://php.net) scripted; just saying!
 
 ## Best Practices
 
