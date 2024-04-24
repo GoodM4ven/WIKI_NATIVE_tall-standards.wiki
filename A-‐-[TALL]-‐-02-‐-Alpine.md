@@ -8,7 +8,7 @@
 
 - When you have [`x-data`](https://alpinejs.dev/directives/data) inlined, you might encounter issues with double-quotes (`""`) breaking the attribute's. The solution is to use a pair of single-quotes (`''`) or (back ticks) for strings inside the value. And then, in some rare cases, you can also rely on Blade to have indented single-quotes inside each others like this: `.post('{{ route('login') }}', ...)`. 
 
-## Code Styling
+## Coding Style
 
 - Using the dedicated `x-init` is recommended, to distinguish it from the other methods in `x-data`.
 
