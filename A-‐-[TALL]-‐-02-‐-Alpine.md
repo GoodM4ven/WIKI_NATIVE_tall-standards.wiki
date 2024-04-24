@@ -1,15 +1,15 @@
-# AlpineJS
+# [AlpineJS](https://alpinejs.dev)
 
 Puts HTMX to shame, that it was there before it and will be there after it's dead!
 
 ## Precautions
 
-- Wrapping the code in a closure is very much recommended as well: `x-init="() => {doSomething(); doAnother();}"`.
+- Wrapping Alpine directives that contain direct JS code, like [`x-init`](https://alpinejs.dev/directives/init) in a closure is very much recommended as well: `x-init="() => {doSomething(); doAnother();}"`.
 
-- When you have `x-data` inlined, you might encounter issues with double-quotes (`""`) breaking the attribute's. The solution is to use a pair of single-quotes (`''`) or (back ticks) for strings inside the value. And then, in some rare cases, you can also rely on Blade to have indented single-quotes inside each others like this: `.post('{{ route('login') }}', ...)`. 
+- When you have [`x-data`](https://alpinejs.dev/directives/data) inlined, you might encounter issues with double-quotes (`""`) breaking the attribute's. The solution is to use a pair of single-quotes (`''`) or (back ticks) for strings inside the value. And then, in some rare cases, you can also rely on Blade to have indented single-quotes inside each others like this: `.post('{{ route('login') }}', ...)`. 
 
 ## Code Styling
 
 - Using the dedicated `x-init` is recommended, to distinguish it from the other methods in `x-data`.
 
-- You're free to inline `x-data` object and write the tall code! But when the feature is ready, link it into an `Alpine.data()` file.
+- You're free to inline `x-data` object and write the tall code! But when the feature is ready, link it into an [`Alpine.data()`](https://alpinejs.dev/globals/alpine-data) file.
