@@ -1,1 +1,25 @@
-S
+We strongly recommend using [Graphite](https://graphite.dev) workflow. Just install it globally as a front-end package using [bun](https://bun.sh) or [npm](https://npm.org). And then check out its workflow explained by using its `gt guide workflow`command.
+
+# Workflow
+
+## Initialization
+
+- Open the project using your IDE and its terminal
+- If you haven't initialized git yet (doesn't have a .git folder), then use `gt init` to begin the flow
+- Submit using `gt submit` command
+
+## Pull-Requesting (Possible Stacking)
+
+1. Checkout where you'd want to be basing your code from
+2. If you have multiple parent main branches (trunks), use `gt config` then `Repository-level settings`, then `Trunk branch` and choose the one you want to be submitting to in the end
+3. Make some changes and then `gt create --all --message "[v1.2.3] Some fix's description"`, which will create a dedicated branch for the changes
+4. If there are modifications and you want to just modify the current branch (feature/fix), then just use `gt modify --all` command.
+5. If you want to continue stacking separate changes (features/fixes), keep using `gt create` command just like previously and it will stack them up! You can always check the current situation using `gt log` command.
+6. In case you wanted to modify something in a previous code stage (branch), use `gt checkout` then use the arrows to select the branch. You make the modification, then use the same `gt modify --all` command. This will keep your other stuff intact, which is pure **AWESOMENESS!**
+7. Once you're done and ready to submit everything in a PR, you can use `gt submit` and add `--stack` in case there will multiple features (branches) at once.
+8. And you can still come back to do `gt checkout` then `gt modify --all` and resubmit using `gt submit --stack` at any time; keeping your reviewers satisfied!
+9. Once all done and merged through the UI, you can come back and checkout your `main` branch, or whatever you're trunking to, and then do `gt sync` command to do all the leftover cleaning magic.
+
+## Trunking (Choosing Base Branch)
+
+- [] TODO
