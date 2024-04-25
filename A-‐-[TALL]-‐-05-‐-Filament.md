@@ -2,6 +2,11 @@
 
 # Tips
 
+## Best Practices
+
+- During form fields data grabbing (submission), it's necessary to take out values quickly from the form's `getState()` method.
+  - It is recommended to reset the form using fill method and right after using the fields.
+
 ## Prerequisite Knowledge
 
 - Be careful when using a `$state` in a closure, as validations won't apply on them if it's reactive (live).
