@@ -12,4 +12,6 @@ Laravel [Livewire](https://livewire.laravel.com) is a wrapper around `axios`, pl
 
 # Learning Resources
 
+## Courses
+
 - [Livewire](https://livewire.laravel.com/screencasts/)
