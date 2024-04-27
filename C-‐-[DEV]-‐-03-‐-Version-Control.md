@@ -32,11 +32,11 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 8. And finally you can checkout to `dev` and continue developing...
 
 TODO
-(after finishing prs and merging dev into main)
-while still trunking to dev
-gt sync, removing the prs
-gt config > switch to main
-gt sync (while REFUSING to remove dev branch)
-`git push origin dev`
-gt trunk back again to dev
+- (after finishing prs and merging dev into main)
+- while still trunking to dev
+- gt sync, removing the prs
+- gt config > switch to main
+- gt sync (while REFUSING to remove dev branch)
+- `git push origin dev`
+- gt trunk back again to dev
 TODO
