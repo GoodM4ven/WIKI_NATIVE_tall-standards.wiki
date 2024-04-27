@@ -30,3 +30,13 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 6. Do change the trunk using `gt config` then `Repository-level settings`, then `Trunk branch` and choose the `dev` branch.
 7. While you're still checked out in `main` branch, do `gt sync` anew. This time it will ensure that `dev` branch is up-to-date with `main` branch.
 8. And finally you can checkout to `dev` and continue developing...
+
+TODO
+(after finishing prs and merging dev into main)
+while still trunking to dev
+gt sync, removing the prs
+gt config > switch to main
+gt sync (while REFUSING to remove dev branch)
+`git push origin dev`
+gt trunk back again to dev
+TODO
