@@ -8,3 +8,7 @@ Laravel [Livewire](https://livewire.laravel.com) is a wrapper around `axios`, pl
   - Instead you should dispatch out to the front-end and `axios` from there, then you're free to send the results back. And don't worry about the security of exposing those public methods and properties, since we already did and created a [package](https://github.com/VPremiss/Livewire-Nonceable) for it!
     - So again, if there are data sent back to Livewire, it must be received by a public method. Securing those is essential.
   - Because of this, the current authentication flow is done via API and through the front-end as well.
+
+## Learning Resources
+
+- [Livewire](https://livewire.laravel.com/screencasts/)
