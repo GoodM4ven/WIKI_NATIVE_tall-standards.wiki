@@ -9,6 +9,7 @@ Laravel [Livewire](https://livewire.laravel.com) is a wrapper around `axios`, pl
     - So again, if there are data sent back to Livewire, it must be received by a public method. Securing those is essential.
   - Because of this, the current authentication flow is done via API and through the front-end as well.
 
-## Learning Resources
+
+# Learning Resources
 
 - [Livewire](https://livewire.laravel.com/screencasts/)
