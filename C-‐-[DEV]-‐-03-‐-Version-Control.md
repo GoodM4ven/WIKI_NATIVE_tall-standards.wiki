@@ -39,3 +39,8 @@ TODO
 - gt sync (while REFUSING to remove dev branch)
 - `git push origin dev`
 - gt trunk back again to dev
+
+TODO
+- git checkout dev
+- git reset --hard main
+- git push --force
