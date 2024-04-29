@@ -36,19 +36,8 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 
 ## Up-To-Date Sub-Trunks
 
-- First, merge some PRs into the `main` branch.
-- 
-TODO
-- (after finishing prs and merging dev into main)
-- while still trunking to dev
-- gt sync, removing the prs
-- gt config > switch to main
-- gt sync (while REFUSING to remove dev branch)
-- `git push origin dev`
-- gt trunk back again to dev
-
-TODO
-- gt checkout dev
-- gt sync
-- git fetch origin
-- git rebase origin/main
+1. Merge PRs into the `main` branch.
+2. Ensure you're on `dev` back again using `gt checkout dev` command. 
+3. Synchronize using `gt sync` to remove the PR branches locally and more...
+4. Fetch the latest changes using the normal `git fetch origin` command.
+5. Rebase the dev branch based on the main trunk's also using ordinary `git rebase origin/main` command.
