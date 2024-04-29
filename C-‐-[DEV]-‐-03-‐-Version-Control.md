@@ -8,6 +8,7 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 - If you haven't initialized git yet (doesn't have a .git folder), then use `gt init` to begin the flow.
 - Submit using `gt submit` command.
 
+
 ## Pull-Requesting (Possible Stacking)
 
 1. Checkout where you'd want to be basing your code from.
@@ -20,6 +21,7 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 8. And you can still come back to do `gt checkout` then `gt modify --all` and resubmit using `gt submit --stack` at any time; keeping your reviewers satisfied!
 9. Once all done and merged through the UI, you can come back and checkout your `main` branch, or whatever you're trunking to, and then do `gt sync` command to do all the leftover cleaning magic.
 
+
 ## Trunking (Choosing Base Branch)
 
 1. Ensure that `main` branch is stable and `gt sync`ed.
@@ -28,9 +30,14 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 4. Submit the changes normally.
 5. Once merged (into main), switch to main again using `gt checkout main`.
 6. Do change the trunk using `gt config` then `Repository-level settings`, then `Trunk branch` and choose the `dev` branch.
-7. While you're still checked out in `main` branch, do `gt sync` anew. This time it will ensure that `dev` branch is up-to-date with `main` branch.
+7. While you're still checked out in `main` branch, do `gt sync` anew. This time it will ensure that `dev` branch is up-to-date with `main` branch. And ignore deleting `dev` branch.
 8. And finally you can checkout to `dev` and continue developing...
 
+
+## Up-To-Date Sub-Trunks
+
+- First, merge some PRs into the `main` branch.
+- 
 TODO
 - (after finishing prs and merging dev into main)
 - while still trunking to dev
