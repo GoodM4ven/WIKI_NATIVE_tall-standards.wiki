@@ -48,6 +48,7 @@ TODO
 - gt trunk back again to dev
 
 TODO
-- git checkout dev
-- git reset --hard main
-- git push --force
+- gt checkout dev
+- gt sync
+- git fetch origin
+- git rebase origin/main
