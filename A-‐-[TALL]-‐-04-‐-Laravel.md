@@ -1,5 +1,10 @@
 # Tips
 
+## Helpers
+
+- If you want the same mechanism by which `config()` keys are processed through a structured array, you can use the Laravel array helpers: `Arr::set()` and `Arr::get()` methods.
+
+
 ## Best Practices
 
 - When trying to access input properties that are on a [`$request`](https://laravel.com/docs/requests), please do use `$request->input('propertyName')` method, instead of accessing it directly.
@@ -9,9 +14,11 @@
 
 - // TODO There should not be any synchronization between migrations and models' data, because that's how migrations are migratable; stage-ing!
 
+
 ## Intellisense
 
 - When providing `@method` hinting doc-blocks for [facade](https://laravel.com/docs/facades)s, make sure to consider even the inherited methods from other classes or their traits. By the way, this intellisense is crucial for testing frameworks and environments, plus analysis.
+
 
 ## Package Development
 
