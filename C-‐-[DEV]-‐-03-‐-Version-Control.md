@@ -42,3 +42,11 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 4. Fetch the latest changes using the normal `git fetch origin` command.
 5. Rebase the dev branch based on the main trunk's also using ordinary `git rebase origin/main` command.
 6. TODO Push the "behind" differences back to dev branch using the usual `git push origin dev` command.
+
+TODO
+merge prs
+gt sync (will end up on dev)
+gt checkout main
+gt sync
+gt checkout dev
+git push origin dev
