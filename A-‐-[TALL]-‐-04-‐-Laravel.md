@@ -3,6 +3,7 @@
 ## Helpers
 
 - If you want the same mechanism by which `config()` keys are processed through a structured array, you can use the Laravel array helpers: `Arr::set()` and `Arr::get()` methods.
+  - However, this counts on `Arr::dot()` and `Arr::undot()` to normalize with the array keys in the first place.
 
 
 ## Best Practices
