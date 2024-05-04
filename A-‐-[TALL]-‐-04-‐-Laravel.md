@@ -23,7 +23,7 @@
 
 ## Package Development
 
-- [Packagist](https://packagist.org/) should only be pushed to upon new releases. Handle the notification webhook manually to do that.
+- [Packagist](https://packagist.org/) should only be pushed to upon new **releases**. Handle the notification webhook manually to do that. It would require the correct API [route](https://packagist.org/about#how-to-update-packages) and the secret, which can be found in your Packagist [profile](https://packagist.org/profile/).
 
 
 # Our Standards
