@@ -42,3 +42,12 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 4. Fetch the latest changes using the normal `git fetch origin` command.
 5. Rebase the dev branch based on the main trunk's also using ordinary `git rebase origin/main` command.
 6. Push the "behind" differences back to dev branch using the usual `git push origin dev` command.
+
+### Create Github Release Tag
+
+1. Change the trunk using `gt config` then `Repository-level settings`, then `Trunk branch` and choose the `main` branch.
+2. Switch to it too using `gt checkout main` command.
+3. Synchronize using `gt sync` but refuse to remove the `dev` branch obviously...
+4. Create the git tag.
+5. Push while "following tags", as it's important.
+6. Create the release on Github.
