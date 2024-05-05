@@ -43,6 +43,9 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 5. Rebase the dev branch based on the main trunk's also using ordinary `git rebase origin/main` command.
 6. Push the "behind" differences back to dev branch using the usual `git push origin dev` command.
 
+>[!IMPORTANT]
+>If this doesn't work, it's because of how awesome forgetting to PR the stuff to main first is! And all thanks to Allah this will gracefully prevent literal disasters. :)
+
 ### Create Github Release Tag
 
 1. Change the trunk using `gt config` then `Repository-level settings`, then `Trunk branch` and choose the `main` branch.
