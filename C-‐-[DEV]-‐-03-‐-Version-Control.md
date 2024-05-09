@@ -54,3 +54,4 @@ We strongly recommend using [Graphite](https://graphite.dev) workflow. Just inst
 4. Create the git tag.
 5. Push while "following tags", as it's important.
 6. Create the release on Github.
+7. Now checkout back to `dev` and change the trunk to it too and then sync and choose to "override current" or something like that!
