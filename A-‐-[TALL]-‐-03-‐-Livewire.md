@@ -13,6 +13,9 @@ Laravel [Livewire](https://livewire.laravel.com) is a wrapper around `axios`, pl
 
 - When dealing with `setTimeout` or [`setInterval`](https://developer.mozilla.org/en-US/docs/Web/API/setInterval) within Alpine, please remember that the context of `this` is gone! So, `this.$wire` is also not going to be defined, and therefore needed to be input as a **parameter** to the function.
 
+- Livewire method returns take time in a JS `Promise` and so they'd need to be `await`ed in `async` methods.
+  - Most probably you'd save each return into an awaited JS variable and then use it freely.
+
 
 # Learning Resources
 
