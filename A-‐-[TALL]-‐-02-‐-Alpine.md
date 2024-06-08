@@ -4,6 +4,8 @@
 
 ## Precautions
 
+- When dealing with `setTimeout` or [`setInterval`](https://developer.mozilla.org/en-US/docs/Web/API/setInterval), please remember that the context of `this` is gone! So, `this.anyAlpineVariable` or anything else in Alpine is also not going to be defined, and therefore needed to be input as a **parameter** to the function.
+
 - Wrapping Alpine directives that contain direct JS code, like [`x-init`](https://alpinejs.dev/directives/init) in a closure is very much recommended as well: `x-init="() => {doSomething(); doAnother();}"`.
 
 - When you have [`x-data`](https://alpinejs.dev/directives/data) inlined, you might encounter issues with double-quotes (`""`) breaking the attribute's. The solution is to use a pair of single-quotes (`''`) or (back ticks) for strings inside the value. And then, in some rare cases, you can also rely on Blade to have indented single-quotes inside each others like this: `.post('{{ route('login') }}', ...)`.
